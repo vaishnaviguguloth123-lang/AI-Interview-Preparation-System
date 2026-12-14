@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InterviewPro | AI Interview Preparation</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            color: #17243a;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: white;
+        }
+        .logo { font-size: 25px; font-weight: bold; color: #3157d5; }
+        nav a {
+            text-decoration: none;
+            margin-left: 20px;
+            color: #17243a;
+        }
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 850px;
+            margin: 0 auto 20px;
+        }
+        .hero p {
+            color: #64748b;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #3157d5;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+        .features {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px 8% 70px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            width: 250px;
+            box-shadow: 0 5px 20px #17243a10;
+        }
+        .card h3 { margin-bottom: 12px; }
+        .card p { color: #64748b; line-height: 1.6; }
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">InterviewPro</div>
+    <div>
+        <a href="{{ url_for('login') }}">Login</a>
+        <a href="{{ url_for('register') }}">Register</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Prepare Smarter. Interview Better.</h1>
+    <p>Practice technical interviews, improve your answers
+       and track your learning progress.</p>
+    <a href="{{ url_for('register') }}" class="btn">
+        Get Started
+    </a>
+</section>
+
+<section class="features">
+    <div class="card">
+        <h3>Technical Practice</h3>
+        <p>Practice questions based on your selected job role.</p>
+    </div>
+
+    <div class="card">
+        <h3>Answer Feedback</h3>
+        <p>Receive keyword-based feedback on your answers.</p>
+    </div>
+
+    <div class="card">
+        <h3>Progress Tracking</h3>
+        <p>View your previous interview attempts and scores.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 InterviewPro | Student Interview Preparation Platform
+</footer>
+
+</body>
+</html>

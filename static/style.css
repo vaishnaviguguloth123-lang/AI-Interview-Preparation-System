@@ -1,0 +1,182 @@
+
+/* =================================
+   INTERVIEWPRO - MAIN STYLESHEET
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #3157d5;
+    --primary-dark: #2443ad;
+    --background: #f4f7fc;
+    --white: #ffffff;
+    --text: #17243a;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --success: #16a36a;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+p {
+    color: var(--muted);
+}
+
+/* Navigation */
+
+nav {
+    background: var(--white);
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.logo {
+    color: var(--primary);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Links and buttons */
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--primary-dark);
+}
+
+button,
+.btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+button:hover,
+.btn:hover {
+    background: var(--primary-dark);
+    color: white;
+}
+
+/* Forms */
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(49,87,213,0.12);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Cards */
+
+.card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    margin: 12px;
+    box-shadow: 0 5px 20px rgba(23,36,58,0.06);
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #eaf0ff;
+    color: var(--text);
+    text-align: left;
+}
+
+td, th {
+    padding: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+/* Flash messages */
+
+.message {
+    background: #e8f7ef;
+    color: #167348;
+    padding: 12px;
+    border-radius: 7px;
+    margin: 10px 0;
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+    nav {
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .card {
+        width: auto;
+        margin: 10px 0;
+    }
+
+    body {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}

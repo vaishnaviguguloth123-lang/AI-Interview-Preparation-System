@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interview Results | InterviewPro</title>
+</head>
+<body style="font-family:Arial;background:#f4f7fc;padding:40px">
+    <h1>Your Interview Results</h1>
+
+    {% for item in interviews %}
+        <div style="background:white;padding:20px;margin:15px 0">
+            <h3>{{ item.role }}</h3>
+            <p><b>Question:</b> {{ item.question }}</p>
+            <p><b>Your answer:</b> {{ item.answer }}</p>
+            <p><b>Keyword coverage:</b> {{ item.score }}%</p>
+            <p><b>Feedback:</b> {{ item.feedback }}</p>
+            <p><small>{{ item.created_at }}</small></p>
+        </div>
+    {% else %}
+        <p>No results available yet.</p>
+    {% endfor %}
+
+    <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+</body>
+</html>

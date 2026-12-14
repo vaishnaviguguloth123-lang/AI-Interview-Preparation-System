@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register | InterviewPro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f7fc;
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+        }
+        .box {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            width: min(380px, 92%);
+        }
+        input, button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+        }
+        button {
+            background: #3157d5;
+            color: white;
+            cursor: pointer;
+        }
+        a { color: #3157d5; }
+        .message { margin-top: 12px; }
+    </style>
+</head>
+<body>
+<div class="box">
+    <h2>Create Account</h2>
+    <p>Join InterviewPro</p>
+
+    {% with messages = get_flashed_messages() %}
+        {% for message in messages %}
+            <p class="message">{{ message }}</p>
+        {% endfor %}
+    {% endwith %}
+
+    <form method="POST">
+        <input name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password"
+               placeholder="Password (minimum 8 characters)"
+               minlength="8" required>
+        <button type="submit">Register</button>
+    </form>
+
+    <p style="margin-top:20px">
+        Already registered? <a href="{{ url_for('login') }}">Login</a>
+    </p>
+</div>
+</body>
+</html>
