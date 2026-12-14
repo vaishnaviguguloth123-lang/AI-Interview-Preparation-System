@@ -105,3 +105,20 @@ http://127.0.0.1:5000
 Developed as a B.Tech Computer Science and Engineering project.
 
 **GitHub:** https://github.com/vaishnaviguguloth123-lang
+## Application Screenshots
+
+### Homepage
+![Homepage]
+
+### Registration Page
+![Registration](screenshots/register.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Interview Practice
+![Interview Practice](screenshots/interview.png)
+
+### Results Page
+![Results](screenshots/results.png)
+![alt text](result.pgn.png) ![alt text](<interview practice.pgn.png>) ![alt text](dashboard.pgn.png) ![alt text](<create account.pgn.png>) ![alt text](register.pgn.png) ![alt text](homepage.png)
